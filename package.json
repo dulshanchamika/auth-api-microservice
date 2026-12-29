@@ -1,7 +1,7 @@
 {
-  "name": "saas-api",
+  "name": "auth-api-microservice",
   "version": "1.0.0",
-  "description": "",
+  "description": "Node.js and Express authentication API with JWT cookies, RBAC, PostgreSQL, Drizzle ORM and Arcjet security.",
   "type": "module",
   "main": "index.js",
   "imports": {
@@ -30,15 +30,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dulshanchamika/saas-api.git"
+    "url": "git+https://github.com/dulshanchamika/auth-api-microservice.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/dulshanchamika/saas-api/issues"
+    "url": "https://github.com/dulshanchamika/auth-api-microservice/issues"
   },
-  "homepage": "https://github.com/dulshanchamika/saas-api#readme",
+  "homepage": "https://github.com/dulshanchamika/auth-api-microservice#readme",
   "dependencies": {
     "@arcjet/headers": "^1.4.0",
     "@arcjet/inspect": "^1.4.0",
