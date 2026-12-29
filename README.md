@@ -5,7 +5,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Enabled-blue.svg)](https://www.docker.com/)
 [![Database: Neon](https://img.shields.io/badge/Database-Neon_PostgreSQL-00E599.svg)](https://neon.tech/)
 
-A production-ready, fully Dockerized Authentication Microservice built with Node.js, Express, and Drizzle ORM. It features advanced security with Arcjet, seamless database branching with Neon Local, and comprehensive user management.
+A Dockerized authentication API project built with Node.js, Express, and Drizzle ORM. It features advanced security with Arcjet, seamless database branching with Neon Local, and comprehensive user management.
 
 ---
 
@@ -53,8 +53,8 @@ A production-ready, fully Dockerized Authentication Microservice built with Node
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/dulshanchamika/saas-api.git
-cd saas-api
+git clone https://github.com/dulshanchamika/auth-api-microservice.git
+cd auth-api-microservice
 ```
 
 ### 2. Configure Environment Variables
